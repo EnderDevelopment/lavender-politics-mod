@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "politimdt",
+  "version": "1.0.0",
+  "name": "Politi MDT",
+  "description": "A police Mobile Data Terminal: register officers, run lookups, issue citations and manage BOLOs.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.politimdt.PolitiMdtMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
